@@ -74,3 +74,4 @@ jobs:
         with:
           name: all-fuzzing-results
           path: fuzzing_results/
+          
